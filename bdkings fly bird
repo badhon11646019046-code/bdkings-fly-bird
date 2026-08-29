@@ -1,0 +1,140 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - BDKINGS FLY BIRD</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    background:#f2f7fb;
+    color:#222;
+    line-height:1.7;
+}
+
+.container{
+    max-width:850px;
+    margin:40px auto;
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 5px 25px rgba(0,0,0,.12);
+}
+
+h1{
+    text-align:center;
+    color:#1769aa;
+    margin-bottom:8px;
+}
+
+.updated{
+    text-align:center;
+    color:#777;
+    margin-bottom:30px;
+}
+
+h2{
+    color:#1769aa;
+    margin-top:28px;
+}
+
+.footer{
+    margin-top:35px;
+    padding-top:20px;
+    border-top:1px solid #ddd;
+    text-align:center;
+    color:#777;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Privacy Policy</h1>
+
+<div class="updated">
+Last Updated: August 29, 2026
+</div>
+
+<p>
+Welcome to <strong>BDKINGS FLY BIRD</strong>. Your privacy is important to us.
+This Privacy Policy explains how information is handled when you use our game.
+</p>
+
+<h2>1. Information We Collect</h2>
+
+<p>
+BDKINGS FLY BIRD does not directly collect, store, or request personal
+information such as your name, phone number, email address, password,
+home address, or photographs.
+</p>
+
+<h2>2. Game Data</h2>
+
+<p>
+The game may store gameplay information such as your best score locally
+on your device. This information is used only to provide game features
+and is not directly sent to us.
+</p>
+
+<h2>3. Internet Connection</h2>
+
+<p>
+BDKINGS FLY BIRD is designed to work offline. The game does not require
+an internet connection for normal gameplay.
+</p>
+
+<h2>4. Third-Party Services</h2>
+
+<p>
+The game does not intentionally collect personal information through
+third-party services. If the application is distributed through a
+third-party platform, that platform may have its own privacy policy
+and data practices.
+</p>
+
+<h2>5. Children's Privacy</h2>
+
+<p>
+BDKINGS FLY BIRD does not knowingly request or collect personal
+information from children or other users.
+</p>
+
+<h2>6. Data Security</h2>
+
+<p>
+Because we do not directly collect personal information through the game,
+there is no personal user database maintained by us for this game.
+</p>
+
+<h2>7. Changes to This Privacy Policy</h2>
+
+<p>
+We may update this Privacy Policy from time to time. Any changes will
+be reflected on this page with an updated date.
+</p>
+
+<h2>8. Contact</h2>
+
+<p>
+If you have questions about this Privacy Policy or BDKINGS FLY BIRD,
+you may contact the developer through the platform where the game
+is published.
+</p>
+
+<div class="footer">
+© 2026 BDKINGS FLY BIRD. All rights reserved.
+</div>
+
+</div>
+
+</body>
+</html>
+```
